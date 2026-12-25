@@ -52,3 +52,4 @@ Everything here is free to use. Made by others:
 - Ysabeau typeface by Christian Thalmann, SIL Open Font License 1.1
 - Impact and footstep sounds by Kenney, CC0 1.0, https://kenney.nl
 - three.js, MIT
+- meshoptimizer decoder, Arseny Kapoulkine, MIT
