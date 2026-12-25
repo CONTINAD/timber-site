@@ -2,6 +2,8 @@
 
 Everything here is free to use. Made by others:
 
+- Temporal anti-aliasing pass based on TRAANode/TAAUNode from three.js, MIT, https://github.com/mrdoob/three.js
+
 - freesound 419928 "Chopping wood.wav" by 14FPanskaSilovsky_Petr, CC0 1.0, https://freesound.org/s/419928/ (from FSD50K)
 - freesound 386222 "Wood - Chopping 4" by ldezem, CC0 1.0, https://freesound.org/s/386222/ (from FSD50K)
 - freesound 320733 "Chopping Kindling.wav" by PapercutterJohn, CC0 1.0, https://freesound.org/s/320733/ (from FSD50K)
